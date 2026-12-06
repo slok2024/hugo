@@ -1,6 +1,7 @@
 重新编译了win7下使用的版本，并通过python制作了一个简单的UI界面！！！
 
-<img width="982" height="794" alt="image" src="https://github.com/user-attachments/assets/abef19e0-2fba-4d98-826c-8a836ef92265" />
+<img width="1082" height="936" alt="image" src="https://github.com/user-attachments/assets/e29355ea-e700-4371-b4e1-45a665312a4d" />
+
 
 
 Hugo 是目前世界上最快的静态网站生成器（Static Site Generator，简称 SSG）。它由 Go 语言（Golang）编写，以惊人的生成速度、极简的安装过程和强大的功能体系而闻名。
